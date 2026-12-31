@@ -189,6 +189,7 @@ export function Search() {
               {/* Combobox de tri */}
               <Combobox
                 value={sortBy}
+                itemToStringLabel={(val) => t(`sort.${val}`)}
                 onValueChange={(val) => {
                   if (val) {
                     setSortBy(val)

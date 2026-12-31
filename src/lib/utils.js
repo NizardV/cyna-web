@@ -83,3 +83,10 @@ export function getStatusBadge(status) {
       return { variant: "destructive", labelKey: "product.unavailable" }
   }
 }
+
+const FALLBACK_IMAGE = "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800"
+
+/** À passer en `onError` d'une image produit : remplace une photo distante qui n'existe plus. */
+export function replaceBrokenImage(e) {
+  if (e.currentTarget.src !== FALLBACK_IMAGE) e.currentTarget.src = FALLBACK_IMAGE
+}

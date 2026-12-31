@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { cn } from "@/lib/utils";
+import { cn, replaceBrokenImage } from "@/lib/utils";
 
 /**
  * Galerie d'images produit avec grande image principale et miniatures cliquables.
@@ -25,6 +25,7 @@ export function ProductGallery({ images, productName }) {
       <div className="bg-cynaDark rounded-2xl h-96 flex items-center justify-center relative overflow-hidden shadow-lg border border-gray-200 group">
         <img
           src={mainImage}
+          onError={replaceBrokenImage}
           alt={productName}
           className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
         />
@@ -43,6 +44,7 @@ export function ProductGallery({ images, productName }) {
           >
             <img
               src={img}
+              onError={replaceBrokenImage}
               alt={`${productName} thumbnail ${index + 1}`}
               className="w-full h-full object-cover"
             />

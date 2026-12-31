@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
-import { cn } from "@/lib/utils";
+import { cn, replaceBrokenImage } from "@/lib/utils";
 import { useTranslation } from "react-i18next";
 
 // Helper pour le badge (repris de ton composant original)
@@ -36,6 +36,7 @@ export function ProductCard({ product }) {
        
           <img
             src={product.imageUrl}
+            onError={replaceBrokenImage}
             alt={product.name}
             className="h-full w-full object-cover transition-transform hover:scale-105 duration-300"
           />
