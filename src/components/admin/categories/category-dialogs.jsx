@@ -3,7 +3,7 @@
  * @description Dialogs de création, édition et suppression de catégorie.
  */
 
-import { useTranslation } from "react-i18next"
+import { Trans, useTranslation } from "react-i18next"
 import {
   Dialog, DialogContent, DialogHeader, DialogTitle,
   DialogDescription, DialogFooter,
@@ -135,11 +135,14 @@ export function DeleteCategoryDialog({ target, onClose, deleting, onConfirm }) {
           <DialogTitle>{t("dialogs.delete.title")}</DialogTitle>
           <DialogDescription asChild>
             <div>
-              <span
-                dangerouslySetInnerHTML={{
-                  __html: t("dialogs.delete.description", { name: target?.name ?? "" }),
-                }}
-              />{" "}
+              <span>
+                <Trans
+                  t={t}
+                  i18nKey="dialogs.delete.description"
+                  values={{ name: target?.name ?? "" }}
+                  components={{ strong: <strong /> }}
+                />
+              </span>{" "}
               {target?.productCount > 0 ? (
                 <span className="text-destructive">
                   {t("dialogs.delete.warningProducts", { count: target.productCount })}

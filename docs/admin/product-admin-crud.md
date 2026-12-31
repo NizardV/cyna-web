@@ -448,8 +448,8 @@ export function makeProduct(overrides = {}) {
 {
   "products": {
     "title": "Produits",
-    "total": "{{count}} produit au total",
-    "total_plural": "{{count}} produits au total",
+    "total_one": "{{count}} produit au total",
+    "total_other": "{{count}} produits au total",
     "new": "Nouveau produit",
     "searchPlaceholder": "Rechercher un produit…",
     "deleteConfirm": "Supprimer ce produit définitivement ?",

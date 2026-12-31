@@ -2,10 +2,10 @@
   "title": "Catégories",
   "subtitle": "Gérez les catégories du catalogue produit.",
   "newCategory": "Nouvelle catégorie",
-  "counter": "{{count}} catégorie",
-  "counter_plural": "{{count}} catégories",
-  "counterFor": "{{count}} catégorie pour « {{search}} »",
-  "counterFor_plural": "{{count}} catégories pour « {{search}} »",
+  "counter_one": "{{count}} catégorie",
+  "counter_other": "{{count}} catégories",
+  "counterFor_one": "{{count}} catégorie pour « {{search}} »",
+  "counterFor_other": "{{count}} catégories pour « {{search}} »",
   "search": {
     "placeholder": "Rechercher par nom, slug…"
   },

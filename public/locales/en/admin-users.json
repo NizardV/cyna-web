@@ -7,8 +7,8 @@
   "filter": {
     "allRoles": "All roles"
   },
-  "count": "{{count}} user",
-  "count_plural": "{{count}} users",
+  "count_one": "{{count}} user",
+  "count_other": "{{count}} users",
   "roles": {
     "User": "User",
     "Admin": "Administrator",

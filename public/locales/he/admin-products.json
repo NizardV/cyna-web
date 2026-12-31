@@ -1,8 +1,8 @@
 {
   "products": {
     "title": "מוצרים",
-    "total": "{{count}} מוצר סה\"כ",
-    "total_plural": "{{count}} מוצרים סה\"כ",
+    "total_one": "{{count}} מוצר סה\"כ",
+    "total_other": "{{count}} מוצרים סה\"כ",
     "new": "מוצר חדש",
     "searchPlaceholder": "חפש מוצר…",
     "deleteConfirm": "למחוק את המוצר לצמיתות?",
