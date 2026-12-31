@@ -1,8 +1,8 @@
 {
   "products": {
     "title": "المنتجات",
-    "total": "{{count}} منتج في المجموع",
-    "total_plural": "{{count}} منتجات في المجموع",
+    "total_one": "{{count}} منتج في المجموع",
+    "total_other": "{{count}} منتجات في المجموع",
     "new": "منتج جديد",
     "searchPlaceholder": "ابحث عن منتج…",
     "deleteConfirm": "حذف هذا المنتج نهائياً؟",

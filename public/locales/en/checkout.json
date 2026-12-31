@@ -34,6 +34,8 @@
     },
     "users_one": "{{count}} user",
     "users_other": "{{count}} users",
+    "devices_one": "{{count}} device",
+    "devices_other": "{{count}} devices",
     "subtotal": "Subtotal (excl. tax)",
     "vat": "VAT (20%)",
     "total": "Total incl. tax",

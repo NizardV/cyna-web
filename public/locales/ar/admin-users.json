@@ -7,8 +7,8 @@
   "filter": {
     "allRoles": "جميع الأدوار"
   },
-  "count": "{{count}} مستخدم",
-  "count_plural": "{{count}} مستخدمون",
+  "count_one": "{{count}} مستخدم",
+  "count_other": "{{count}} مستخدمون",
   "roles": {
     "User": "مستخدم",
     "Admin": "مشرف",

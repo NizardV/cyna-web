@@ -34,6 +34,8 @@
     },
     "users_one": "{{count}} utilisateur",
     "users_other": "{{count}} utilisateurs",
+    "devices_one": "{{count}} appareil",
+    "devices_other": "{{count}} appareils",
     "subtotal": "Sous-total HT",
     "vat": "TVA (20%)",
     "total": "Total TTC",

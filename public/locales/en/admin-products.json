@@ -1,8 +1,8 @@
 {
   "products": {
     "title": "Products",
-    "total": "{{count}} product total",
-    "total_plural": "{{count}} products total",
+    "total_one": "{{count}} product total",
+    "total_other": "{{count}} products total",
     "new": "New product",
     "searchPlaceholder": "Search for a product…",
     "deleteConfirm": "Permanently delete this product?",

@@ -1,7 +1,7 @@
 {
   "title": "קטלוג שירותים",
-  "results": "שירות {{count}}",
-  "results_plural": "{{count}} שירותים",
+  "results_one": "שירות {{count}}",
+  "results_other": "{{count}} שירותים",
   "resultsLabel": "תוצאות חיפוש",
   "noResults": "אין תוצאות",
   "noResultsHint": "נסה לשנות את קריטריוני החיפוש.",

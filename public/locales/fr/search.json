@@ -1,7 +1,7 @@
 {
   "title": "Catalogue de services",
-  "results": "{{count}} service",
-  "results_plural": "{{count}} services",
+  "results_one": "{{count}} service",
+  "results_other": "{{count}} services",
   "resultsLabel": "Résultats de recherche",
   "noResults": "Aucun résultat",
   "noResultsHint": "Essayez de modifier vos critères de recherche.",

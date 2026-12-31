@@ -34,6 +34,8 @@
     },
     "users_one": "{{count}} مستخدم",
     "users_other": "{{count}} مستخدمين",
+    "devices_one": "{{count}} جهاز",
+    "devices_other": "{{count}} أجهزة",
     "subtotal": "المجموع الجزئي (بدون ضريبة)",
     "vat": "ضريبة القيمة المضافة (20%)",
     "total": "المجموع الكلي شامل الضريبة",

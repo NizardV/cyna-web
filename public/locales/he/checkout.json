@@ -34,6 +34,8 @@
     },
     "users_one": "{{count}} משתמש",
     "users_other": "{{count}} משתמשים",
+    "devices_one": "{{count}} מכשיר",
+    "devices_other": "{{count}} מכשירים",
     "subtotal": "סכום ביניים (ללא מע\"מ)",
     "vat": "מע\"מ (20%)",
     "total": "סה\"כ כולל מע\"מ",
