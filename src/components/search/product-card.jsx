@@ -14,7 +14,7 @@ import { Skeleton } from "@/components/ui/skeleton"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { Card, CardContent } from "@/components/ui/card"
-import { cn, formatPrice } from "@/lib/utils"
+import { cn, formatPrice, replaceBrokenImage } from "@/lib/utils"
 
 // ---------------------------------------------------------------------------
 // Helpers — status PascalCase → badge
@@ -62,6 +62,7 @@ export function ProductCard({ product }) {
         {/* Vignette */}
         <img
           src={product.imageUrl}
+          onError={replaceBrokenImage}
           alt={product.name}
           className={cn(
             "relative z-20 aspect-video w-full object-cover brightness-60 grayscale dark:brightness-40",
